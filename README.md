@@ -1,4 +1,4 @@
-# Legacy of Moundain ClassicUO fork
+# Legacy of Moundain ModernUO fork
 
 - Features and bug fixes are meant to emulate publish 43 before the influence of Mythic and Broadsword.
 - Contains all code for quality of life improvements and extra content to make the freeshard fun and engaging to play!
