@@ -1,3 +1,14 @@
+# Legacy of Moundain ClassicUO fork
+
+- Features and bug fixes are meant to emulate publish 43 before the influence of Mythic and Broadsword.
+- Contains all code for quality of life improvements and extra content to make the freeshard fun and engaging to play!
+- All efforts are shared with ModernUO and made available to everyone.
+- Updated with changes from the original repository regularly.
+
+## Features
+
+- No extra features yet. But contributions were already done.
+
 <p align="center">
   <a href="https://muo.gg"><img alt="ModernUO - Ultima Online Server Emulator for the modern era!" src="https://cdn.muo.gg/gh/muo-logo.svg" width=128px /></a>
 </p>
